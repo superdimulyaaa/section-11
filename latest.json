@@ -14,7 +14,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2027-01-01T23:44:31.334512",
+    "last_updated": "2027-01-02T03:44:07.028524",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.6.4"
@@ -23,7 +23,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-10-19",
-    "age_days": 74,
+    "age_days": 75,
     "total_months": 30,
     "history_confidence": "high"
   },
@@ -36,10 +36,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 2.49,
-      "atl": 0.03,
-      "tsb": 2.46,
-      "ramp_rate": -0.45,
+      "ctl": 2.8,
+      "atl": 0.06,
+      "tsb": 2.74,
+      "ramp_rate": -0.51,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -181,7 +181,7 @@
     },
     "phase_detected": "Taper",
     "phase_triggers": [
-      "TSB 2.46 positive",
+      "TSB 2.74 positive",
       "CTL stable/declining"
     ],
     "seasonal_context": "Early Base",
@@ -205,7 +205,7 @@
     "p_max": null,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2027-01-01T23:44:31.333814",
+    "calculation_timestamp": "2027-01-02T03:44:07.027970",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
@@ -220,22 +220,6 @@
   },
   "recent_activities": [],
   "wellness_data": [
-    {
-      "date": "2026-12-26",
-      "weight_kg": null,
-      "resting_hr": null,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
     {
       "date": "2026-12-27",
       "weight_kg": null,
@@ -318,6 +302,22 @@
     },
     {
       "date": "2027-01-01",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_formatted": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null
+    },
+    {
+      "date": "2027-01-02",
       "weight_kg": null,
       "resting_hr": null,
       "hrv_rmssd": null,
